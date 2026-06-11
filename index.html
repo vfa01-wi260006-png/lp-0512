@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自己紹介</title>
+    <style>
+        /* 全体のスタイル */
+        body {
+            font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+            line-height: 1.6;
+            color: #f9f8f3;
+            background-color: #000000;
+            margin: 0;
+            padding: 0;
+        }
+        
+
+        /* コンテンツを囲む枠 */
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #0b0000;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        /* ヘッダー部分 */
+        header {
+            text-align: center;
+            border-bottom: 2px solid #eaeaea;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
+            color: #2c3e50;
+            font-size: 2em;
+        }
+
+        header p {
+            margin: 0;
+            color: #7f8c8d;
+            font-size: 1.1em;
+        }
+
+        /* 各セクションのスタイル */
+        .section {
+            margin-bottom: 35px;
+            background-color: rgb(2, 2, 0);
+        }
+
+        .section h2 {
+            color: #34495e;
+            border-left: 5px solid #3498db;
+            padding-left: 10px;
+            font-size: 1.3em;
+        }
+
+        /* プロフィール欄の横並び設定 */
+        .profile-flex {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            align-items: center;
+        }
+
+        /* アイコン画像のプレースホルダー */
+        .profile-image {
+            width: 240px;
+            height: 280px;
+            background-color: #e0e0e0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #888;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        /* 画像のサイズ調整（ちょうせい） */
+        .setimg {
+            width: 200px;
+            height: 150px;
+        }
+
+        .position {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        /* リストのスタイル */
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+        }
+
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* フッター */
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eaeaea;
+            color: #bdc3c7;
+            font-size: 0.9em;
+        }
+
+        /* スマートフォン向けの設定 */
+        @media (max-width: 600px) {
+            .container {
+                margin: 20px;
+                padding: 20px;
+            }
+
+            .profile-flex {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .section h2 {
+                text-align: left;
+            }
+        }
+        h2, .section h2 {
+                color: #0314f8e8 !important;
+             border-left-color: #fbf6f6 !important;
+        }
+        p, .section p {
+              color: #ece8e8 !important;
+        }
+        strong {
+             color: #fffcfc !important;
+        }
+        header h1 {
+            font-size: 2.2em;
+             font-weight: bold;
+             background: linear-gradient(270deg, #ffffff, #7dd3fc, #f9a8d4, #fde68a, #ffffff);
+             background-size: 400% 400%;
+             -webkit-background-clip: text;
+             background-clip: text;
+             color: transparent;
+             filter: drop-shadow(0 0 8px rgba(3, 16, 255, 0.97));
+             animation: flowGradient 6s ease infinite;
+        }
+
+        @keyframes flowGradient {
+              0%{background-position:0% 50%}
+             50%{background-position:100% 50%}
+             100%{background-position:0% 50%}
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>エンワカ</h1>
+            <p>横浜医療秘書&IT専門学校</p>
+            <p>T1Bクラス</p>
+        </header>
+
+        <div class="section profile-flex">
+            <img src="365a65860a1c7581e286082c612a18ec.jpg" class="profile-image">
+            <div class="profile-info">
+                <h2>基本情報</h2>
+                <p><strong>氏名:</strong>エン</p>
+                <p><strong>母国:</strong>中国（CHINA）</p>
+                <p><strong>所在地:</strong> 神奈川県 横浜市</p>
+                <p><strong>趣味:</strong> ビリヤード、ゲーム、旅行 </p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>私について</h2>
+            <p>皆さん、こんにちは。
+            私はエンです。
+            中国から来ました。
+            今、日本の大学でITを専攻しています。
+            日本の生活が好きで、日本語を一生懸命勉強しています。
+            これからもよろしくお願いします。
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>好きな食べ物</h2>
+            <ul>
+                <li>ラーメン</li>
+                <li>寿司</li>
+                <li>果物</li>
+                <li>中華料理</li>
+                <li>焼肉</li>
+            </ul>
+        </div>
+        <div class="position">
+            <div class="section">
+                <h2>好きなゲーム</h2>
+                <p>王者荣耀</p>
+                <img src="c22ce7ae9ba71d6e23cc12a58caf7abc.jpg" alt="" width="200" height="auto">
+            </div>
+
+            <div class="section">
+                <h2>好きな日本の場所</h2>
+                <p>東京タワー</p>
+                <img src="8e52ed93faa6a64acfd99c3885b75efc.jpg" alt="" width="210" height="auto">
+            </div>
+
+            <div class="section">
+                <h2>好きな映画</h2>
+                <p></p>鬼滅の刃</p>
+                <img src="81160f84b4ffb2064273a196b9bde7c3.jpg" alt="" width="210" height="auto">
+            </div>
+        </div>
+
+        
+    </div>
+    <!-- 鬼灭之刃 标题+视频 -->
+<div style="text-align:center; margin-top: 60px;">
+    <h2 style="color:#fff; font-size:28px; letter-spacing:5px; margin-bottom:25px;
+    text-shadow: 0 0 8px #ff4444, 0 0 15px #ff6666;">
+        《鬼滅之刃》
+    </h2>
+<video controls loop style="width: 700px; border-radius: 16px;">
+      <source src="98bb8865467ee8705d7fa0ed12a5df66.mp4" type="video/mp4">
+      你的浏览器不支持视频播放
+    </video>
+</div>
+<div class="footer">
+            &copy; 2026 UserName. All Rights Reserved.
+        </div>
+    </body>
+          <style>
+body {
+    cursor: default;
+}
+.star {
+    position: fixed;
+    pointer-events: none;
+    animation: starFade 1s ease-out forwards;
+}
+@keyframes starFade {
+    0% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: scale(0);
+    }
+}
+    /* 夜空背景 */
+body {
+    background: #000;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* 满天超多星星 超级快往下飘 */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background-image:
+    radial-gradient(3px 3px at 3% 8%, #fff, transparent),
+    radial-gradient(2px 2px at 7% 20%, #fff, transparent),
+    radial-gradient(3px 3px at 12% 35%, #fff, transparent),
+    radial-gradient(2px 2px at 18% 50%, #fff, transparent),
+    radial-gradient(3px 3px at 23% 65%, #fff, transparent),
+    radial-gradient(2px 2px at 28% 10%, #fff, transparent),
+    radial-gradient(3px 3px at 33% 25%, #fff, transparent),
+    radial-gradient(2px 2px at 38% 40%, #fff, transparent),
+    radial-gradient(3px 3px at 43% 55%, #fff, transparent),
+    radial-gradient(2px 2px at 48% 70%, #fff, transparent),
+    radial-gradient(3px 3px at 53% 15%, #fff, transparent),
+    radial-gradient(2px 2px at 58% 30%, #fff, transparent),
+    radial-gradient(3px 3px at 63% 45%, #fff, transparent),
+    radial-gradient(2px 2px at 68% 60%, #fff, transparent),
+    radial-gradient(3px 3px at 73% 75%, #fff, transparent),
+    radial-gradient(2px 2px at 78% 20%, #fff, transparent),
+    radial-gradient(3px 3px at 83% 35%, #fff, transparent),
+    radial-gradient(2px 2px at 88% 50%, #fff, transparent),
+    radial-gradient(3px 3px at 93% 65%, #fff, transparent),
+    radial-gradient(2px 2px at 98% 80%, #fff, transparent),
+    radial-gradient(1px 1px at 5% 90%, #eee, transparent),
+    radial-gradient(1px 1px at 10% 60%, #eee, transparent),
+    radial-gradient(1px 1px at 15% 25%, #eee, transparent),
+    radial-gradient(1px 1px at 20% 85%, #eee, transparent),
+    radial-gradient(1px 1px at 25% 55%, #eee, transparent),
+    radial-gradient(1px 1px at 30% 5%, #eee, transparent),
+    radial-gradient(1px 1px at 35% 40%, #eee, transparent),
+    radial-gradient(1px 1px at 40% 65%, #eee, transparent),
+    radial-gradient(1px 1px at 45% 95%, #eee, transparent),
+    radial-gradient(1px 1px at 50% 30%, #eee, transparent),
+    radial-gradient(1px 1px at 55% 55%, #eee, transparent),
+    radial-gradient(1px 1px at 60% 80%, #eee, transparent),
+    radial-gradient(1px 1px at 65% 15%, #eee, transparent),
+    radial-gradient(1px 1px at 70% 40%, #eee, transparent),
+    radial-gradient(1px 1px at 75% 65%, #eee, transparent),
+    radial-gradient(1px 1px at 80% 90%, #eee, transparent),
+    radial-gradient(1px 1px at 85% 25%, #eee, transparent),
+    radial-gradient(1px 1px at 90% 50%, #eee, transparent),
+    radial-gradient(1px 1px at 95% 75%, #eee, transparent);
+
+    background-size: 100% 100%;
+    opacity: 1;
+    /* 超级飞快 */
+    animation: starRun 8s linear infinite;
+}
+@keyframes starRun {
+    0% {transform: translateY(0);}
+    100% {transform: translateY(-100%);}
+}
+
+/* 右上角月亮 */
+body::after {
+    content: "☽";
+    position: fixed;
+    top: 30px;
+    right: 50px;
+    font-size: 80px;
+    color: #fffbd8;
+    z-index: -1;
+    opacity: 0.9;
+}
+
+/* 流星划过效果 */
+.shooting-star {
+    position: fixed;
+    top: 0;
+    width: 100px;
+    height: 2px;
+    background: linear-gradient(-45deg, #fff, transparent);
+    border-radius: 999px;
+    filter: drop-shadow(0 0 6px #fff);
+    animation: shoot 3s linear infinite;
+    opacity: 0;
+    z-index: -1;
+}
+@keyframes shoot {
+    0% {
+        transform: translateX(0) translateY(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateX(-600px) translateY(600px);
+        opacity: 0;
+    }
+}
+</style>
+
+
+<script>
+document.addEventListener('mousemove', function(e) {
+    const star = document.createElement('div');
+    star.className = 'star';
+    star.innerHTML = '✦';
+    star.style.left = e.clientX + 'px';
+    star.style.top = e.clientY + 'px';
+    star.style.color = '#ffffff';
+    star.style.fontSize = Math.random()*15+10 + 'px';
+    document.body.appendChild(star);
+    setTimeout(()=> star.remove(), 1000);
+})
+</script>
+
+</html>
